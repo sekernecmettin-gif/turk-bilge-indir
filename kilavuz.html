@@ -40,7 +40,7 @@
   }
   .ust-bag { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; margin-bottom: 18px; font-size: 14px; }
   .ust-bag a { color: #13507a; font-weight: bold; text-decoration: none; }
-  @media print { .ust-bag { display: none; } }
+  @media print { .ust-bag { display: none; } html { background: #fff; } }
 </style>
 </head>
 <body>
@@ -64,7 +64,7 @@
 <h3>Pardus / Debian (okul tahtaları, ETAP dahil)</h3>
 <div class="adim">
 <ol>
-  <li><code>turk-bilge_1.7.4_amd64.deb</code> dosyasını indirin.</li>
+  <li><code>turk-bilge_1.8.5_amd64.deb</code> dosyasını indirin.</li>
   <li>Dosyaya <strong>çift tıklayın</strong>. Pardus Paket Kurucu açılır.</li>
   <li><strong>Kur</strong> düğmesine basın. Gerekirse yönetici parolasını girin (ETAP tahtalarında <code>etapadmin</code> parolası gerekebilir).</li>
   <li>Kurulum bitince program kendiliğinden başlar.</li>
@@ -75,7 +75,7 @@
 <h3>Windows</h3>
 <div class="adim">
 <ol>
-  <li><code>TurkBilge-1.7.4.exe</code> dosyasını indirin.</li>
+  <li><code>TurkBilge-1.8.5.exe</code> dosyasını indirin.</li>
   <li>Dosyaya <strong>çift tıklayın</strong>. Kurulum gerektirmez, doğrudan açılır.</li>
   <li>Windows "Bilinmeyen yayımcı" uyarısı verirse <strong>Ek bilgi → Yine de çalıştır</strong> deyin.</li>
   <li>Açılan siyah pencere program çalıştığı sürece açık kalmalıdır; pencereyi kapatınca program da kapanır.</li>
@@ -87,7 +87,7 @@
 <p>Kapıyı kendiniz seçmek isterseniz:</p>
 <div class="adim">
 <ol>
-  <li>İndirme sayfasından <code>ayar.txt</code> dosyasını indirin ve <code>TurkBilge-1.7.4.exe</code> ile <strong>aynı klasöre</strong> koyun.</li>
+  <li>İndirme sayfasından <code>ayar.txt</code> dosyasını indirin ve <code>TurkBilge-1.8.5.exe</code> ile <strong>aynı klasöre</strong> koyun.</li>
   <li>Dosyayı Not Defteri ile açın; <code>#KAPI=8090</code> satırının başındaki <code>#</code> işaretini silip sayıyı değiştirin (ör. <code>KAPI=18090</code>).</li>
   <li>Kaydedin, programı kapatıp yeniden açın.</li>
 </ol>
@@ -123,9 +123,48 @@
   <li><strong>Bir yeri yakından gösterme:</strong> Haritadaki bir işarete dokunun, açılan kartta o yerin <strong>bugünkü uydu ve şehir görünümünü</strong> görebilirsiniz.</li>
   <li><strong>Arama:</strong> <span class="tus">/</span> tuşuyla arama kutusunu açıp bir olay, şehir ya da devlet yazın; harita oraya gider.</li>
   <li><strong>Sorular:</strong> Her konuda açık uçlu sorular ve cevap düğmesi vardır; ölçme-değerlendirmede kullanılabilir.</li>
+  <li><strong>Ansiklopedi:</strong> Haritada bir konu ya da yer seçiliyken bilgi kartındaki <strong>TDV İslâm Ansiklopedisi ↗</strong> düğmesine dokunun; konu ansiklopedide aranır ve tarayıcıda yeni sekmede açılır. Türk devletlerinin bayrak düğmeleri de o devletin maddesini açar.</li>
+  <li><strong>Diğer ansiklopediler:</strong> Sol panelin altında, EBA ve MEBİ'nin yanındaki <strong>Ansiklopediler</strong> düğmesi; TDV İslâm Ansiklopedisi, Atatürk Ansiklopedisi, Türk Dünyası Ansiklopedisi ve TTK Ansiklopedik Türk Tarih Sözlüğü bağlantılarını açar.</li>
 </ul>
 
-<h2>6. Kısayol Tuşları</h2>
+<h2>6. Yıllık ve Günlük Planlar</h2>
+<p>Sol panelin altındaki <strong>Planlar</strong> düğmesi, 2026-2027 eğitim öğretim yılının yıllık ve günlük planlarını açar. Planlar MEB'in Türkiye Yüzyılı Maarif Modeli öğretim programlarından ve 2026-2027 çalışma takviminden hazırlanmıştır; tatil haftaları, okul temelli planlama haftaları ve belirli gün ve haftalar planda yer alır.</p>
+<div class="adim">
+<ol>
+  <li><strong>Ders</strong> listesinden dersi seçin: 9, 10, 11. sınıf Tarih, 12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük ya da Türk Kültür ve Medeniyet Tarihi (2 saat).</li>
+  <li><strong>Okul ve öğretmen bilgileri</strong> bölümünü açıp okul adını, öğretmen adlarını (birden çok öğretmen varsa virgülle ayırarak), şubeleri ve okul müdürünü yazın. Bu bilgiler bilgisayarda saklanır; bir kez yazmanız yeterlidir.</li>
+  <li><strong>Yıllık Plan</strong> sekmesi bütün yılı tek tabloda gösterir. <strong>Günlük Plan</strong> sekmesinde üstteki hafta düğmelerinden haftayı seçin.</li>
+  <li>Belgede değiştirmek istediğiniz metne tıklayıp düzeltin. Bu düzeltmeler saklanmaz; yazdırmadan ya da Word'e aktarmadan önce yapın.</li>
+  <li><strong>Yazdır / PDF</strong> ile yazıcıya gönderin ya da PDF olarak kaydedin. <strong>Word'e aktar</strong> ile planı Word belgesi (.docx) olarak indirin; yıllık plan yatay sayfada açılır.</li>
+</ol>
+</div>
+<table>
+  <tr><th>Plan</th><th>İçerik</th></tr>
+  <tr><td>Yıllık plan</td><td>Ay, hafta ve ders saati; ünite ve içerik çerçevesi; öğrenme çıktıları ve süreç bileşenleri; ölçme ve değerlendirme; sosyal-duygusal öğrenme becerileri, değerler, okuryazarlık becerileri; belirli gün ve haftalar; farklılaştırma (zenginleştirme ve destekleme).</td></tr>
+  <tr><td>Günlük plan</td><td>Bölüm I: ders, sınıflar, ünite, içerik çerçevesi, süre. Bölüm II: kazanımlar, yöntem ve teknikler, araç-gereçler, öğretme-öğrenme uygulamaları, ünite kavramları. Bölüm III: farklılaştırma. Bölüm IV: programlar arası bileşenler. Bölüm V: ölçme-değerlendirme ve açıklamalar.</td></tr>
+</table>
+<p>Günlük planda <strong>Konuya git</strong> düğmesi o haftanın konusunu haritada açar. Yıllık plandaki <strong>Günlük plan ›</strong> düğmeleri de ilgili haftanın günlük planına götürür.</p>
+<div style="text-align:center; margin:12px 0;">
+  <img src="img/plan-yillik.jpg" alt="Planlar penceresinde 9. sınıf tarih yıllık planı" style="max-width:100%; border:1px solid #cdd7e1; border-radius:6px;">
+  <div class="kucuk" style="margin-top:4px;">Planlar penceresi: yıllık plan.</div>
+</div>
+
+<h2>7. Zümre Toplantı Tutanağı</h2>
+<p>Planlar düğmesinin yanındaki <strong>Zümre</strong> düğmesi, sene başı zümre öğretmenleri toplantı tutanağını açar. Tutanak; zümre dersleri, dayanaklar, gündem maddeleri ve kararlarıyla eksiksiz gelir.</p>
+<div class="adim">
+<ol>
+  <li>Üstteki alanlara okul adını, zümre başkanını, 1. ve 2. öğretmeni, okul müdürünü, toplantı türünü, karar sayısını, tarihi, saati ve yeri yazın. Okul adı ve müdür bilgisi Planlar ile ortaktır.</li>
+  <li>Adlar tutanağa kendiliğinden yerleşir: <strong>Katılanlar</strong> satırında önce zümre başkanı, sonra öğretmenler yazılır; imza bölümünde bütün öğretmenler yan yana, altında okul müdürünün onayı yer alır.</li>
+  <li>Tutanağın her yerine tıklayıp yazabilir, silebilir, yeni satır ekleyebilirsiniz. Değişiklikler bilgisayarda kendiliğinden saklanır.</li>
+  <li><strong>Yazdır / PDF</strong> ya da <strong>Word'e aktar</strong> ile çıktısını alın. Baştan başlamak için <strong>Şablona dön</strong> düğmesine basın; bu, tutanaktaki değişiklikleri siler, alanlardaki bilgiler kalır.</li>
+</ol>
+</div>
+<div style="text-align:center; margin:12px 0;">
+  <img src="img/zumre.jpg" alt="Zümre toplantı tutanağı penceresi" style="max-width:100%; border:1px solid #cdd7e1; border-radius:6px;">
+  <div class="kucuk" style="margin-top:4px;">Zümre toplantı tutanağı penceresi.</div>
+</div>
+
+<h2>8. Kısayol Tuşları</h2>
 <table>
   <tr><th>Tuş</th><th>İşlev</th><th>Tuş</th><th>İşlev</th></tr>
   <tr><td><span class="tus">→</span> / <span class="tus">←</span></td><td>Sonraki / önceki konu</td><td><span class="tus">K</span></td><td>Kalem</td></tr>
@@ -137,12 +176,14 @@
   <tr><td><span class="tus">/</span></td><td>Akıllı arama</td><td><span class="tus">Ctrl</span>+<span class="tus">K</span></td><td>Akıllı arama</td></tr>
 </table>
 
-<h2>7. Sık Sorulanlar</h2>
+<h2>9. Sık Sorulanlar</h2>
 <h3>Program açılmıyor / sayfa gelmiyor</h3>
 <p>Pardus'ta birkaç saniye bekleyip uygulama menüsünden yeniden açın. Gerekirse bilgisayarı yeniden başlatın; program kuruluysa açılışta kendiliğinden hazır olur.</p>
 <p><strong>Windows'ta</strong> siyah pencerede "kapı açılamadı" yazıyorsa en yeni sürümü indirin ve gerekirse yukarıdaki <em>Kapı (port) ayarı</em> bölümüne göre <code>ayar.txt</code> ile başka bir kapı seçin.</p>
 <h3>Haritalar geliyor ama "bugünkü görünüm" boş</h3>
 <p>Bu katman internet ister. İnternet yoksa normaldir; tarihî haritalar yine de tam çalışır.</p>
+<h3>TDV İslâm Ansiklopedisi maddesi program içinde açılmıyor</h3>
+<p>Ansiklopedi sitesi, maddelerinin başka programların içinde gösterilmesine izin vermiyor. Maddeler bu yüzden tarayıcıda yeni sekmede, ansiklopedinin kendi sayfasında açılır. Sekmeyi kapatınca haritaya dönersiniz.</p>
 <h3>Başka tahtadan açamıyorum</h3>
 <p>Tarayıcıya programın kurulu olduğu bilgisayarın adresini <code>http://&lt;sunucu-ip&gt;:8090</code> biçiminde yazdığınızdan ve iki tahtanın aynı ağda olduğundan emin olun.</p>
 
@@ -153,7 +194,7 @@
 
 <footer>
 TÜRK BİLGE · Lise Tarih Haritaları · Program yapımcısı: Tarih Öğretmeni Necmettin ŞEKER<br>
-Harita kaynakları: historical-basemaps (Ourednik, GPL-3.0) · Natural Earth (kamu malı) · Sürüm 1.7.4
+Harita kaynakları: historical-basemaps (Ourednik, GPL-3.0) · Natural Earth (kamu malı) · Sürüm 1.8.5
 </footer>
 
 </body>

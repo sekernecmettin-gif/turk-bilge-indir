@@ -22,6 +22,9 @@ En son sürümü sağdaki **[Releases](../../releases/latest)** bölümünden in
 - Kurulumdan sonra program uygulama menüsünde **TÜRK BİLGE** adıyla yer alır.
 - Okul ağındaki diğer tahta ve bilgisayarlardan erişmek için tarayıcıya `http://<sunucu-ip>:8090` yazın.
 - İnternetsiz ortamlarda da bütün haritalar çalışır; yalnızca "bugünkü görünüm" uydu/sokak katmanı internet ister.
+- **Planlar:** 9, 10, 11. sınıf Tarih, 12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük ve Türk Kültür ve Medeniyet Tarihi dersleri için 2026-2027 yıllık ve haftalık günlük planlar (MEB Maarif Modeli öğretim programları ve çalışma takvimi). Yazdırılır ya da Word belgesi olarak kaydedilir.
+- **Zümre:** sene başı zümre öğretmenleri toplantı tutanağı; okul ve öğretmen bilgileri yazılır, her yeri düzenlenebilir, yazdırılır ya da Word'e aktarılır.
+- **Ansiklopediler:** seçili konu TDV İslâm Ansiklopedisi'nde yeni sekmede açılır; EBA ve MEBİ yanındaki düğmeden Atatürk Ansiklopedisi, Türk Dünyası Ansiklopedisi ve TTK Ansiklopedik Türk Tarih Sözlüğü'ne de ulaşılır.
 
 ## Lisans ve kaynaklar
 
@@ -66,6 +69,17 @@ Bilgisayar yöneticileri aynı ayarı `TURK_BILGE_KAPI` ortam değişkeniyle de 
 - **Sağ araç çubuğu:** kalem, fosforlu, ok, silgi, renkler, katmanlar, tam ekran.
 - **Haritadaki işaretler:** tıklayınca bilgi kartı ve o yerin bugünkü görünümü açılır.
 - **Veri notu:** bazı yıllarda sağ üstte çıkan uyarı kutusu; sağ üstündeki **×** ile kapatılır.
+
+### Yıllık ve günlük planlar
+1. Sol panelin altındaki **Planlar** düğmesine basın, **Ders** listesinden dersi seçin.
+2. **Okul ve öğretmen bilgileri** bölümüne okul adını, öğretmenleri (virgülle), şubeleri ve okul müdürünü yazın; bilgiler bilgisayarda saklanır.
+3. **Yıllık Plan** bütün yılı gösterir; **Günlük Plan**'da üstten haftayı seçin. **Konuya git** haftanın konusunu haritada açar.
+4. Metne tıklayıp düzeltebilirsiniz. **Yazdır / PDF** ya da **Word'e aktar** ile çıktı alın (yıllık plan yatay sayfa).
+
+### Zümre toplantı tutanağı
+1. **Zümre** düğmesine basın; okul, zümre başkanı, 1. ve 2. öğretmen, müdür, tarih, saat ve yeri yazın.
+2. Adlar katılanlar satırına ve imza bölümüne kendiliğinden yerleşir.
+3. Tutanağın her yeri düzenlenebilir; değişiklikler kendiliğinden saklanır. **Şablona dön** tutanağı baştan başlatır.
 
 ### Kısayol tuşları
 | Tuş | İşlev | Tuş | İşlev |
